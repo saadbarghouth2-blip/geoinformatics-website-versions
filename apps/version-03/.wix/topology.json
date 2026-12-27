@@ -1,0 +1,11 @@
+{
+  "production": {
+    "id": "560f3b09-a304-4e34-87ec-b1bec20965a2",
+    "site": {
+      "main": "https://wd2wer-headless-czvbgijruyx-yaboulnour21-140c.wix-site-host.com"
+    },
+    "dashboard": {
+      "main": "https://manage.wix.com/dashboard/4f907d2c-c509-4467-9e88-5d69c613ad62?apps-override=560f3b09-a304-4e34-87ec-b1bec20965a2"
+    }
+  }
+}

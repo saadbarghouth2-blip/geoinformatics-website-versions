@@ -1,0 +1,6 @@
+{
+  "name": "GeoInformatics — Spatial Intelligence & GIS Engineering",
+  "description": "Enterprise GIS infrastructure, remote sensing, GeoAI, 3D digital twins, and geospatial training across the MENA region.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

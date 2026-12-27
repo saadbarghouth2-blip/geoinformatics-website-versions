@@ -1,0 +1,11 @@
+{
+  "production": {
+    "id": "f702268c-9216-4174-b26c-0bf88fab71ab",
+    "site": {
+      "main": "https://7aareu-geo-informatics-reac-yaboulnour21-140c.wix-site-host.com"
+    },
+    "dashboard": {
+      "main": "https://manage.wix.com/dashboard/ec4a78b0-d78a-47fe-a1cc-fb64fd7f4c3a?apps-override=f702268c-9216-4174-b26c-0bf88fab71ab"
+    }
+  }
+}

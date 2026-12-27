@@ -1,0 +1,8 @@
+{
+  "projectType": "Site",
+  "appId": "ea2ff8a1-0b11-44e5-afa7-54ce666a53be",
+  "siteId": "4f907d2c-c509-4467-9e88-5d69c613ad62",
+  "site": {
+    "outputDirectory": "./dist"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "enterprise-gis": {
+    "title": "Egypt's Greater Cairo area with a population of over 22 million ",
+    "source": "https://images.nasa.gov/details/iss074e0043738",
+    "detailTitle": "Cairo, Egypt, the Arab nation's largest city located near the Nile Delta",
+    "detailSource": "https://images.nasa.gov/details/iss073e0134628"
+  },
+  "utility-networks": {
+    "title": "NASA Stennis Infrastructure Upgrades",
+    "source": "https://images.nasa.gov/details/SSC-20240501-s00509",
+    "detailTitle": "NASA Stennis Infrastructure Upgrades",
+    "detailSource": "https://images.nasa.gov/details/SSC-20240501-s00520"
+  },
+  "digital-twins": {
+    "title": "The well-lit city of Dubai, United Arab Emirates",
+    "source": "https://images.nasa.gov/details/iss072e447465",
+    "detailTitle": "The United Arab Emirates' two most populous cities of Dubai and Abu Dhabi",
+    "detailSource": "https://images.nasa.gov/details/iss073e0003324"
+  },
+  "drone-mapping": {
+    "title": "NASA drone navigation flight test",
+    "source": "https://images.nasa.gov/details/AFRC2026-0152-22",
+    "detailTitle": "Drone Test Flight Over Sand Dunes",
+    "detailSource": "https://images.nasa.gov/details/PIA26677"
+  },
+  "data-engineering": {
+    "title": "Updated ARIA Map of CA Camp Fire Damage",
+    "source": "https://images.nasa.gov/details/PIA22819",
+    "detailTitle": "ARIA Maps Damage in Fort Myers From Hurricane Ian",
+    "detailSource": "https://images.nasa.gov/details/PIA25426"
+  },
+  "gis-app-dev": {
+    "title": "Satellites Image Mozambique Flooding after Cyclone Idai",
+    "source": "https://images.nasa.gov/details/PIA23142",
+    "detailTitle": "Updated NASA Satellite Flood Map of Southeastern Texas (ALOS-2 Data)",
+    "detailSource": "https://images.nasa.gov/details/PIA21931"
+  },
+  "geo-ai": {
+    "title": "Meandering Mississippi",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001929",
+    "detailTitle": "New Orleans, Louisiana",
+    "detailSource": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001878"
+  },
+  "digital-maps": {
+    "title": "Nile River Delta, Egypt",
+    "source": "https://images.nasa.gov/details/sts41g-120-175",
+    "detailTitle": "Egypt's Nile Delta region",
+    "detailSource": "https://images.nasa.gov/details/iss072e905240"
+  },
+  "dem-models": {
+    "title": "Himalayas as seen from STS-66 shuttle Atlantis",
+    "source": "https://images.nasa.gov/details/sts066-158-181",
+    "detailTitle": "Earth Observations Composite",
+    "detailSource": "https://images.nasa.gov/details/iss047e087333"
+  },
+  "building-heights": {
+    "title": "Earth Observations taken by the Expedition 39 Crew",
+    "source": "https://images.nasa.gov/details/iss039e018511",
+    "detailTitle": "Earth observations taken by Expedition 44 crewmember",
+    "detailSource": "https://images.nasa.gov/details/iss044e022479"
+  },
+  "oil-spill-detection": {
+    "title": "Oil Spill in the Gulf of Mexico",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001877",
+    "detailTitle": "ASTER Views the Gulf of Mexico Oil Spill in Infrared May 1",
+    "detailSource": "https://images.nasa.gov/details/PIA13091"
+  },
+  "crop-monitoring": {
+    "title": "Irrigated fields in Wadi As-Sirhan, Saudi Arabia",
+    "source": "https://images.nasa.gov/details/PIA15849",
+    "detailTitle": "Al Jowf, Saudi Arabia",
+    "detailSource": "https://images.nasa.gov/details/PIA23955"
+  }
+}
